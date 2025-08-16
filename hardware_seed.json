@@ -1,0 +1,38 @@
+[
+    {
+        "Status":  "Verified",
+        "Contributor":  "Novicracker",
+        "Hardware":  "NVIDIA RTX 4090",
+        "Benchmarks":  "TBD",
+        "Type":  "GPU",
+        "AI_Software":  "PyTorch, TensorFlow, llama.cpp",
+        "OS":  "Win/Linux"
+    },
+    {
+        "Status":  "Verified",
+        "Contributor":  "Novicracker",
+        "Hardware":  "AMD RX 7900 XTX",
+        "Benchmarks":  "TBD",
+        "Type":  "GPU",
+        "AI_Software":  "PyTorch ROCm, llama.cpp",
+        "OS":  "Linux (ROCm)"
+    },
+    {
+        "Status":  "Verified",
+        "Contributor":  "Novicracker",
+        "Hardware":  "Intel Core i9 14900K",
+        "Benchmarks":  "TBD",
+        "Type":  "CPU",
+        "AI_Software":  "llama.cpp",
+        "OS":  "Win/Linux"
+    },
+    {
+        "Status":  "Verified",
+        "Contributor":  "Novicracker",
+        "Hardware":  "Apple M2 Pro",
+        "Benchmarks":  "TBD",
+        "Type":  "SoC",
+        "AI_Software":  "MLX, PyTorch Metal",
+        "OS":  "macOS"
+    }
+]
